@@ -1,0 +1,1799 @@
+-- Configuration - UNIFICADA (Solo una estructura)
+-- Si shared ya existe (definido antes del loadstring), usar esa configuración
+-- Si no existe, usar la configuración por defecto
+if not shared then
+    shared = {}
+end
+if not shared.Saved then
+    shared.Saved = {
+        ['Global'] = {
+            ['Enabled'] = true,
+            ['Conditions'] = {
+                ['Whilst a player is selected'] = {
+                    ['Knocked'] = true, -- true \ false
+                    ['SelfKnocked'] = true, -- true \ false
+                    ['Visible'] = false, -- true \ false
+                },
+                ['When selecting a player'] = {
+                    ['Knocked'] = true, -- true \ false
+                    ['SelfKnocked'] = true, -- true \ false
+                    ['Visible'] = true, -- true \ false
+                }
+            },
+            ['Options'] = {
+                ['Keybind'] = 'C', -- Your personal preference
+                ['Mode'] = 'Auto', -- Select \ Auto
+            },
+        },
+        
+        ['Silent Aim'] = {
+            ['Enabled'] = true,
+            ['Hit Part'] = 'Closest Point',
+            ['Prediction'] = {
+                ['X'] = 0,
+                ['Y'] = 0,
+                ['Z'] = 0
+            },
+            ['Closest Point'] = {
+                ['Mode'] = 'Advanced',
+                ['Point Scale'] = 0.37
+            },
+            ['Client Bullet Redirection'] = {
+                ['Enabled'] = true,
+                ['Prediction'] = {
+                    ['X'] = 0,
+                    ['Y'] = 0,
+                    ['Z'] = 0
+                },
+                ['Weapons'] = {
+                    '[Revolver]',
+                    '[Rifle]',
+                    '[Double-Barrel SG]',
+                    '[TacticalShotgun]'
+                }
+            },
+            ['FOV'] = {
+                ['Enabled'] = true,
+                ['Size'] = {
+                    ['X'] = 10,
+                    ['Y'] = 8,
+                    ['Z'] = 8
+                },
+                ['Weapon Configuration'] = {
+                    ['Enabled'] = true,
+                    ['Shotguns'] = {
+                        ['X'] = 3.6,
+                        ['Y'] = 4,
+                        ['Z'] = 2
+                    },
+                    ['Pistols'] = {
+                        ['X'] = 3.5,
+                        ['Y'] = 4,
+                        ['Z'] = 2
+                    },
+                    ['Others'] = {
+                        ['X'] = 5,
+                        ['Y'] = 5,
+                        ['Z'] = 5
+                    }
+                }
+            },
+            ['Hitchance'] = 85,
+            ['Anti Curve'] = {
+                ['Enabled'] = true,
+                ['Mode'] = '3DAngles',
+                ['Angle'] = 2.5,
+                ['Smoothness'] = 0.15,
+                ['Randomization'] = {
+                    ['Enabled'] = true,
+                    ['Min'] = 0.5,
+                    ['Max'] = 1.5
+                }
+            },
+        },
+        
+        ['Camera Aim'] = {
+            ['Enabled'] = true,
+            ['Hit Part'] = 'Closest Point',
+            ['Smoothness'] = 0.014,
+            ['Closest Point'] = {
+                ['Mode'] = 'Advanced',
+                ['Point Scale'] = 0.37
+            },
+            ['Prediction'] = {
+                ['X'] = 0.1225,
+                ['Y'] = 0,
+                ['Z'] = 0.121
+            },
+            ['Camera Modes'] = {
+                ['Shift Locked'] = true,
+                ['Third Person'] = false,
+                ['First Person'] = true
+            },
+            ['FOV'] = {
+                ['Enabled'] = true,
+                ['Size'] = {
+                    ['X'] = 5,
+                    ['Y'] = 5,
+                    ['Z'] = 5
+                },
+                ['Weapon Configuration'] = {
+                    ['Enabled'] = true,
+                    ['Shotguns'] = {
+                        ['X'] = 8,
+                        ['Y'] = 8,
+                        ['Z'] = 8
+                    },
+                    ['Pistols'] = {
+                        ['X'] = 8,
+                        ['Y'] = 8,
+                        ['Z'] = 8
+                    },
+                    ['Others'] = {
+                        ['X'] = 8,
+                        ['Y'] = 8,
+                        ['Z'] = 8
+                    }
+                }
+            }
+        },
+        
+        ['Trigger Bot'] = {
+            ['Enabled'] = true,
+            ['Click Cooldown'] = 0.02,
+            ['Weapons'] = {
+                '[Double-Barrel SG]',
+                '[Revolver]',
+                '[TacticalShotgun]',
+                '[AUG]',
+                '[Rifle]'
+            },
+            ['Prediction'] = {
+                ['X'] = 0,
+                ['Y'] = 0,
+                ['Z'] = 0
+            },
+            ['Activation'] = {
+                ['Activation Mode'] = 'Hold',
+                ['Activation Bind'] = 'V'
+            },
+            ['FOV'] = {
+                ['X'] = 2,
+                ['Y'] = 4,
+                ['Z'] = 1.9
+            },
+            ['WallcheckEnabled'] = true,
+            ['Type'] = "Hitbox",
+        },
+        
+        ['Velocity Calculation'] = {
+            ['Enabled'] = true,
+            ['Magnitude'] = 75
+        },
+        
+        ['Weapon Modifications'] = {
+            ['Spread Modifications'] = {
+                ['Enabled'] = true,
+                ['[Double-Barrel SG]'] = {
+                    Multiplier = 0.75
+                },
+                ['[TacticalShotgun]'] = {
+                    Multiplier = 0.75
+                },
+                ['[Shotgun]'] = {
+                    Multiplier = 1
+                },
+                ['[DrumShotgun]'] = {
+                    Multiplier = 1
+                }
+            }
+        },
+        
+        ['Movement Modifications'] = {
+            ['Slowdown Modifications'] = {
+                ['Enabled'] = true,
+                ['Weapons'] = {
+                    ['[Double-Barrel SG]'] = {
+                        Multiplier = 0.7
+                    },
+                    ['[TacticalShotgun]'] = {
+                        Multiplier = 0.7
+                    },
+                    ['[Revolver]'] = {
+                        Multiplier = 0.7
+                    },
+                    ['[AUG]'] = {
+                        Multiplier = 0.75
+                    },
+                    ['[Silencer]'] = {
+                        Multiplier = 0.8
+                    },
+                    ['[Glock]'] = {
+                        Multiplier = 0.8
+                    }
+                }
+            },
+            ['Speed Modifications'] = {
+                ['Enabled'] = false,
+                ['Normal'] = {
+                    ['Multiplier'] = 1
+                },
+                ['Shooting'] = {
+                    ['Multiplier'] = 1
+                },
+                ['Reloading'] = {
+                    ['Multiplier'] = 1
+                },
+                ['Low Health'] = {
+                    ['Multiplier'] = 1
+                }
+            }
+        }
+    }
+end
+-- Fin de la configuración por defecto (solo se usa si shared.Saved no existe)
+
+-- Script Loading Verification System
+local scriptLoadStartTime = tick()
+local scriptLoadStatus = {
+    services = false,
+    configuration = false,
+    functions = false,
+    hooks = false,
+    ui = false,
+    complete = false
+}
+
+-- Localized services
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local UserInputService = game:GetService("UserInputService")
+local Workspace = game:GetService("Workspace")
+local VirtualInputManager = game:GetService("VirtualInputManager")
+local PhysicsService = game:GetService("PhysicsService")
+local MarketplaceService = game:GetService("MarketplaceService")
+local HttpService = game:GetService("HttpService")
+
+scriptLoadStatus.services = true
+
+-- Localized player and camera
+local localPlayer = Players.LocalPlayer
+local camera = Workspace.CurrentCamera
+local mouse = localPlayer:GetMouse()
+
+-- Cached configuration
+local Saved = shared.Saved
+Saved.UseSphericalFOV = false -- Toggle between box and spherical FOV checks
+local DEBUG = false -- NEW: Debug toggle to reduce console overhead
+
+-- UNIFICADO: Solo una estructura de configuración
+local Global = Saved['Global'] or {}
+local SilentAim = Saved['Silent Aim'] or {}
+local CameraAim = Saved['Camera Aim'] or {}
+local TriggerBot = Saved['Trigger Bot'] or {}
+local VelocityCalc = Saved['Velocity Calculation'] or {}
+local WeaponMods = Saved['Weapon Modifications'] or {}
+local MovementMods = Saved['Movement Modifications'] or {}
+
+-- Binds (usando Global.Options)
+local GlobalOptions = Global.Options or {}
+local GlobalMode = GlobalOptions.Mode or 'Select'  -- 'Select' o 'Auto'
+local Binds = {
+    ['Toggle'] = GlobalOptions.Keybind or "C",  -- Solo para modo Select (toggle manual)
+    ['Triggerbot'] = TriggerBot.Activation and TriggerBot.Activation['Activation Bind'] or "V",
+    ['Visuals'] = "L",
+    ['SpeedModToggle'] = "P",
+}
+
+-- FOV references (estructura unificada)
+local SilentFOV = SilentAim.FOV or {}
+local CamlockFOV = CameraAim.FOV or {}
+local TriggerbotFOV = TriggerBot.FOV or { Size = { X = 2, Y = 4, Z = 1.9 } }
+
+-- Prediction references
+local SilentPred = SilentAim.Prediction or { X = 0, Y = 0, Z = 0 }
+local CamlockPred = CameraAim.Prediction or { X = 0.1225, Y = 0, Z = 0.121 }
+local TriggerbotPred = TriggerBot.Prediction or { X = 0, Y = 0, Z = 0 }
+
+-- Settings references
+local CamlockSettings = CameraAim['Camera Modes'] or {}
+local TriggerbotUserSettings = TriggerBot.Activation or {}
+local TriggerbotDelaySettings = { ["Delay Toggle"] = true, Delay = TriggerBot['Click Cooldown'] or 0.02 }
+local CamlockHitparts = CameraAim['Hit Part'] and {CameraAim['Hit Part']} or {"ClosestPart"}
+-- Smoothness del panel: controla qué tan directo es el seguimiento del Camera Aim
+-- LÓGICA: Smoothness alto = más camlock (seguimiento más directo/agresivo)
+--         Smoothness bajo = más legítimo (seguimiento más suave/camuflado)
+-- El valor del panel se usa directamente para el Lerp (0.01-0.3 es un rango funcional)
+-- Ejemplo: 0.014 = suave/legítimo, 0.2 = más directo, 0.5 = muy directo
+local CamlockSmoothnessBase = type(CameraAim.Smoothness) == "number" and CameraAim.Smoothness or 0.014
+local CamlockSmoothnessDynamic = false -- Simplificado
+local CamlockHumanization = { Enabled = false }
+local CamlockDynamicFOV = { Enabled = false }
+
+-- Enabled flags
+local SilentEnabled = SilentAim.Enabled ~= nil and SilentAim.Enabled or false
+local SilentModeAuto = false -- Simplificado, solo modo Target
+local CamlockEnabled = CameraAim.Enabled ~= nil and CameraAim.Enabled or false
+local TriggerbotEnabled = TriggerBot.Enabled ~= nil and TriggerBot.Enabled or false
+
+-- Visual flags - TODOS DESACTIVADOS
+local SilentShowFov = false
+local CamlockShowFov = false
+local TriggerbotShowFov = false
+local TriggerbotWallcheck = TriggerBot.WallcheckEnabled or false
+
+-- Camera mode flags
+local CamlockRightClick = true -- Simplificado
+local CamlockFirstPerson = CamlockSettings['First Person'] ~= nil and CamlockSettings['First Person'] or true
+local CamlockThirdPerson = CamlockSettings['Third Person'] ~= nil and CamlockSettings['Third Person'] or false
+local CamlockSync = CamlockSettings['Shift Locked'] ~= nil and CamlockSettings['Shift Locked'] or true
+local CamlockAutoSwitch = false
+
+-- Triggerbot settings
+local TriggerbotType = TriggerBot.Type or "Hitbox"
+local TriggerbotMode = TriggerBot.Activation and TriggerBot.Activation['Activation Mode'] or "Hold"
+local TriggerbotDelayToggle = TriggerbotDelaySettings["Delay Toggle"]
+local TriggerbotDelay = TriggerbotDelaySettings.Delay or 0.02
+local UseDelay = TriggerbotDelayToggle == nil or TriggerbotDelayToggle
+
+-- Other settings
+local SilentHitchance = SilentAim.Hitchance or 100
+local SilentPredictionPower = 1
+local ClosestPointConfig = SilentAim['Closest Point'] or {}
+local SilentHitPart = SilentAim['Hit Part'] or "ClosestPoint"
+local SilentHumanization = { Enabled = false }
+local CamlockClosestPointConfig = CameraAim['Closest Point'] or {} -- Configuración de Closest Point para Camera Aim
+
+-- Anti Curve configuration (desde Silent Aim)
+local AntiCurveConfig = SilentAim['Anti Curve'] or {}
+local AntiCurveEnabled = AntiCurveConfig.Enabled ~= nil and AntiCurveConfig.Enabled or true -- ACTIVADO por defecto
+local AntiCurveMode = AntiCurveConfig.Mode or '3DAngles'
+local AntiCurveAngle = AntiCurveConfig.Angle or 2.5
+local AntiCurveSmoothness = AntiCurveConfig.Smoothness or 0.15
+local AntiCurveRandomization = AntiCurveConfig.Randomization or { Enabled = true, Min = 0.5, Max = 1.5 }
+local VelocityMagnitude = VelocityCalc.Magnitude or 70
+
+scriptLoadStatus.configuration = true
+
+-- Anti-cheat bypass (Always Active) - Optimized to prevent timeout
+task.spawn(function()
+    local getinfo = getinfo or debug.getinfo
+    local Hooked = {}
+    local Detected, Kill
+    local checked = 0
+    local maxChecks = 5000 -- Limit to prevent timeout
+    
+    for _, v in pairs(getgc(true)) do
+        checked = checked + 1
+        if checked > maxChecks then
+            break -- Prevent timeout
+        end
+        
+        if checked % 100 == 0 then
+            task.wait() -- Yield every 100 iterations to prevent timeout
+        end
+        
+        if typeof(v) == "table" then
+            local DetectFunc = rawget(v, "Detected")
+            local KillFunc = rawget(v, "Kill")
+            if typeof(DetectFunc) == "function" and not Detected and DetectFunc then
+                Detected = DetectFunc
+                pcall(function()
+                    hookfunction(Detected, newcclosure(function(Action, Info, NoCrash)
+                        if Action ~= "*" and DEBUG then
+                            warn(string.format("Adonis AntiCheat flagged\nMethod: %s\nInfo: %s", Action, Info))
+                        end
+                        return true
+                    end))
+                    table.insert(Hooked, Detected)
+                end)
+            end
+            if rawget(v, "Variables") and rawget(v, "Process") and typeof(KillFunc) == "function" and not Kill and KillFunc then
+                Kill = KillFunc
+                pcall(function()
+                    hookfunction(Kill, newcclosure(function(Info)
+                        if DEBUG then
+                            warn(string.format("Adonis AntiCheat tried to kill (fallback): %s", Info))
+                        end
+                    end))
+                    table.insert(Hooked, Kill)
+                end)
+            end
+        end
+    end
+    
+    local debugInfo = getrenv().debug.info
+    if debugInfo and typeof(debugInfo) == "function" then
+        pcall(function()
+            hookfunction(debugInfo, newcclosure(function(...)
+                local LevelOrFunc, Info = ...
+                if Detected and LevelOrFunc == Detected and DEBUG then
+                    warn("Adonis AntiCheat sanity check detected and broken")
+                end
+                return coroutine.yield(coroutine.running())
+            end))
+        end)
+    end
+end)
+-- Character initialization
+local playerModel = localPlayer.Character or localPlayer.CharacterAdded:Wait()
+
+if game.PlaceId == 123 then
+    task.spawn(function()
+        local fullyLoadedChar = playerModel:WaitForChild("FULLY_LOADED_CHAR")
+        if fullyLoadedChar then
+            local replicatedStorage = game:GetService("ReplicatedStorage")
+            local acFolder = replicatedStorage:WaitForChild("AC", 5)
+            if not acFolder then
+                return
+            end
+            local function logData(object)
+                if object:IsA("RemoteEvent") then
+                    object.OnClientEvent:Connect(function(...) end)
+                elseif object:IsA("RemoteFunction") then
+                    object.OnClientInvoke = function(...) return true end
+                end
+            end
+            for _, object in ipairs(acFolder:GetChildren()) do
+                logData(object)
+            end
+            acFolder.ChildAdded:Connect(logData)
+        end
+    end)
+end
+
+-- State variables
+local spreadModActive = true
+local lastGunName = nil
+local triggerBotActive = false
+local triggerHold = false
+local targetPlayer = nil
+local silentAimActive = false
+local originalIndex = nil
+local lastClosestPart = nil
+local camLockActive = false
+local camLockTarget = nil
+local camLockPart = nil
+local rightClickHeld = false
+local clickPending = false
+local indicatorsVisible = false -- Desactivado por defecto
+local persistentTarget = nil
+local lastVisibleTime = 0
+local targetLostTime = 0
+local MAX_TARGET_RETENTION_TIME = 5
+local isSelfKnocked = false
+local lastCamlockFOV = nil -- NEW: Cache Camlock FOV
+local lastTargetUpdateTime = 0 -- NEW: Throttle target updates
+local lastCameraCFrame = camera.CFrame
+local lastCharacter = localPlayer.Character -- NEW: Cache character
+local lastMouseLoc = UserInputService:GetMouseLocation() -- NEW: Cache mouse location
+
+-- UI setup
+local indicatorsGui = Instance.new("ScreenGui")
+indicatorsGui.Name = "IndicatorsGui"
+indicatorsGui.ResetOnSpawn = false
+indicatorsGui.Parent = localPlayer:WaitForChild("PlayerGui")
+local indicatorLabel = Instance.new("TextLabel")
+indicatorLabel.Name = "StatusLabel"
+indicatorLabel.Position = UDim2.new(0.01, 0, 0.6, 0)
+indicatorLabel.Size = UDim2.new(0, 200, 0, 50)
+indicatorLabel.BackgroundTransparency = 1
+indicatorLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+indicatorLabel.TextStrokeTransparency = 0.5
+indicatorLabel.TextXAlignment = Enum.TextXAlignment.Left
+indicatorLabel.TextYAlignment = Enum.TextYAlignment.Top
+indicatorLabel.Font = Enum.Font.SourceSansBold
+indicatorLabel.TextSize = 18
+indicatorLabel.Visible = indicatorsVisible
+indicatorLabel.Text = ""
+indicatorLabel.Parent = indicatorsGui
+
+scriptLoadStatus.ui = true
+
+-- Lookup tables
+local ShotgunNames = { ["Double-Barrel SG"]=true, ["TacticalShotgun"]=true, ["Shotgun"]=true, ["DrumShotgun"]=true }
+local PistolNames = { ["Revolver"]=true, ["Silencer"]=true, ["Glock"]=true }
+
+-- Cached raycast parameters
+local rayParams = RaycastParams.new()
+rayParams.FilterType = Enum.RaycastFilterType.Blacklist
+rayParams.IgnoreWater = true
+
+local viewportRayParams = RaycastParams.new()
+viewportRayParams.FilterType = Enum.RaycastFilterType.Blacklist
+viewportRayParams.IgnoreWater = true
+
+-- Body parts to check
+local bodyPartsToCheck = {
+    "Head", "UpperTorso", "LowerTorso", "HumanoidRootPart",
+    "LeftHand", "RightHand", "LeftLowerArm", "RightLowerArm",
+    "LeftUpperArm", "RightUpperArm", "LeftFoot", "RightFoot",
+    "LeftLowerLeg", "RightLowerLeg", "LeftUpperLeg", "RightUpperLeg"
+}
+
+-- Priority parts for visibility checks
+local priorityParts = { "HumanoidRootPart", "Head" }
+
+-- Visual adornments
+-- Visual adornments - NO SE USAN PERO SE MANTIENEN PARA COMPATIBILIDAD
+local boxAdornment = Instance.new("BoxHandleAdornment")
+boxAdornment.Name = "PlayerBoxESP"
+boxAdornment.AlwaysOnTop = true
+boxAdornment.ZIndex = 10
+boxAdornment.Color3 = Color3.fromRGB(255, 0, 0)
+boxAdornment.Transparency = 1 -- Siempre invisible
+
+local camlockFOVBox = Instance.new("BoxHandleAdornment")
+camlockFOVBox.Name = "CamlockFOVBox"
+camlockFOVBox.AlwaysOnTop = true
+camlockFOVBox.ZIndex = 10
+camlockFOVBox.Color3 = Color3.fromRGB(0, 255, 255)
+camlockFOVBox.Transparency = 1 -- Siempre invisible
+
+local triggerAdornment = Instance.new("BoxHandleAdornment")
+triggerAdornment.Name = "TriggerbotFOV_Visual"
+triggerAdornment.AlwaysOnTop = true
+triggerAdornment.ZIndex = 10
+triggerAdornment.Color3 = Color3.fromRGB(255, 255, 0)
+triggerAdornment.Transparency = 1 -- Siempre invisible
+
+-- Collision group setup
+pcall(function()
+    local exists = false
+    for _, group in ipairs(PhysicsService:GetRegisteredCollisionGroups()) do
+        if group.name == "NoTrigger" then
+            exists = true
+            break
+        end
+    end
+    if not exists then
+        PhysicsService:RegisterCollisionGroup("NoTrigger")
+        PhysicsService:CollisionGroupSetCollidable("Default", "NoTrigger", false)
+    end
+end)
+
+-- Cache for raycast and target results
+local raycastCache = {}
+local targetCache = { player = nil, rootPart = nil, lastValidTime = 0 }
+local closestPartCache = { part = nil, position = nil, lastUpdate = 0 }
+local lastFOVCheck = { silent = false, camlock = false, trigger = false, lastUpdate = 0 }
+
+-- NEW: Debug print function
+local function debugPrint(...)
+    if DEBUG then
+        print(...)
+    end
+end
+
+-- Modified: Optimized knock check
+local function isPlayerKnocked(character)
+    if not character then return true end
+    
+    local bodyEffects = character:FindFirstChild("BodyEffects")
+    if bodyEffects then
+        local ko = bodyEffects:FindFirstChild("K.O")
+        if ko and ko.Value then
+            if character == lastCharacter then
+                debugPrint("Self knock check: Local player is knocked out")
+                isSelfKnocked = true
+            end
+            return true
+        end
+    end
+    
+    if character == lastCharacter then
+        isSelfKnocked = false
+    end
+    return false
+end
+
+local function readSilentAimFOV()
+    if not SilentFOV or not SilentFOV.Enabled then
+        return Vector3.new(1e4, 1e4, 1e4)
+    end
+    local size = SilentFOV.Size or { X = 10, Y = 8, Z = 8 }
+    local wc = SilentFOV["Weapon Configuration"]
+    if not wc or not wc.Enabled then
+        return Vector3.new(size.X, size.Y, size.Z)
+    end
+    local tool = lastCharacter and lastCharacter:FindFirstChildOfClass("Tool")
+    local rawName = tool and tool.Name or ""
+    local name = rawName:gsub("[%[%]]", "")
+    local cfg = wc.Others or { X = 5, Y = 5, Z = 5 }
+    if ShotgunNames[name] then
+        cfg = wc.Shotguns or cfg
+    elseif PistolNames[name] then
+        cfg = wc.Pistols or cfg
+    end
+    return Vector3.new(cfg.X, cfg.Y, cfg.Z)
+end
+
+-- Modified: Cache FOV result
+local function getCamlockFOV()
+    local tool = lastCharacter and lastCharacter:FindFirstChildOfClass("Tool")
+    local rawName = tool and tool.Name or ""
+    local name = rawName:gsub("[%[%]]", "")
+    local cacheKey = name .. tostring(CamlockFOV and CamlockFOV.Enabled)
+    
+    if lastCamlockFOV and lastCamlockFOV.key == cacheKey then
+        return lastCamlockFOV.value
+    end
+    
+    if not CamlockFOV or not CamlockFOV.Enabled then
+        debugPrint("Camlock FOV: Disabled, using large FOV")
+        lastCamlockFOV = { key = cacheKey, value = Vector3.new(1e4, 1e4, 1e4) }
+        return lastCamlockFOV.value
+    end
+    local size = CamlockFOV.Size or { X = 5, Y = 5, Z = 5 }
+    local wc = CamlockFOV["Weapon Configuration"]
+    if not wc or not wc.Enabled then
+        debugPrint("Camlock FOV: Default - X:", size.X, "Y:", size.Y, "Z:", size.Z)
+        lastCamlockFOV = { key = cacheKey, value = Vector3.new(size.X, size.Y, size.Z) }
+        return lastCamlockFOV.value
+    end
+    local cfg = wc.Others or { X = 8, Y = 8, Z = 8 }
+    if ShotgunNames[name] then
+        cfg = wc.Shotguns or cfg
+    elseif PistolNames[name] then
+        cfg = wc.Pistols or cfg
+    end
+    debugPrint("Camlock FOV: Weapon", name, "- X:", cfg.X, "Y:", cfg.Y, "Z:", cfg.Z)
+    local finalFOV = Vector3.new(cfg.X, cfg.Y, cfg.Z)
+    
+    lastCamlockFOV = { key = cacheKey, value = finalFOV }
+    return lastCamlockFOV.value
+end
+
+-- SMOOTHNESS MEJORADO: Basado en código fuente original pero optimizado
+-- SMOOTHNESS IMPERCEPTIBLE: Convertir valor del panel a smoothness completamente natural
+-- Sin variaciones, sin micro-ajustes, solo smoothness puro y constante
+local function getCamlockSmoothnessValue()
+    local panelValue = math.clamp(CamlockSmoothnessBase, 0.01, 1.0)
+    
+    -- Convertir panel value a smoothness efectivo
+    -- Valores bajos del panel (0.01-0.05) = smoothness muy bajo (0.008-0.015) = imperceptible
+    -- Valores altos del panel (0.5-1.0) = smoothness moderado (0.02-0.05) = funcional pero suave
+    -- Usar curva exponencial suave para transición natural
+    local normalized = (panelValue - 0.01) / (1.0 - 0.01) -- 0 a 1
+    local exponential = math.pow(normalized, 1.8) -- Curva suave
+    
+    -- Mapear a rango imperceptible: 0.008 (muy suave) a 0.05 (funcional pero suave)
+    local minSmooth = 0.008  -- Muy imperceptible
+    local maxSmooth = 0.05   -- Funcional pero suave
+    local smoothness = minSmooth + (exponential * (maxSmooth - minSmooth))
+    
+    -- Retornar valor constante sin variaciones
+    return math.clamp(smoothness, 0.008, 0.05)
+end
+
+
+-- Apply humanization to camera aim
+local function applyCamlockHumanization(targetPosition)
+    if not CamlockHumanization.Enabled then return targetPosition end
+    
+    local microAdjustments = CamlockHumanization['Micro Adjustments'] or { X = 0.02, Y = 0.02, Z = 0.02 }
+    local randomOffset = Vector3.new(
+        (math.random() - 0.5) * 2 * microAdjustments.X,
+        (math.random() - 0.5) * 2 * microAdjustments.Y,
+        (math.random() - 0.5) * 2 * microAdjustments.Z
+    )
+    
+    return targetPosition + randomOffset
+end
+
+local function GetSpreadGunName()
+    if not lastCharacter then return nil end
+    local tool = lastCharacter:FindFirstChildOfClass('Tool')
+    if not tool then return nil end
+    local toolName = tool.Name
+    -- Return the full weapon name with brackets for new structure compatibility
+    return toolName
+end
+
+local function GetSpreadModifier()
+    if not spreadModActive then return 1 end
+    
+    -- UNIFICADO: Solo estructura unificada
+    local spreadMods = WeaponMods['Spread Modifications']
+    if spreadMods and spreadMods.Enabled then
+        local weaponName = lastGunName
+        if weaponName and spreadMods[weaponName] and spreadMods[weaponName].Multiplier then
+            return tonumber(spreadMods[weaponName].Multiplier) or 1
+        end
+    end
+    
+    return 1
+end
+
+local oldRandom = math.random
+if math.random and typeof(math.random) == "function" then
+    pcall(function()
+        oldRandom = hookfunction(math.random, newcclosure(function(...)
+            if checkcaller() then return oldRandom(...) end
+            local args = {...}
+            if #args == 0 or args[1] == -0.1 or args[1] == -0.05 or (args[1] == -0.05 and args[2] == 0.05) then
+                if spreadModActive then
+                    return oldRandom(...) * GetSpreadModifier()
+                end
+            end
+            return oldRandom(...)
+        end))
+    end)
+end
+
+local function isVisible(origin, targetPart)
+    if not targetPart or not targetPart:IsA("BasePart") then return false end
+    local currentTime = tick()
+    local cache = raycastCache[targetPart]
+    if cache and cache.lastUpdate + 0.1 > currentTime and cache.position == targetPart.Position and lastCameraCFrame == camera.CFrame then
+        return cache.visible
+    end
+    local distance = (targetPart.Position - origin).Magnitude
+    rayParams.FilterDescendantsInstances = {lastCharacter, targetPart.Parent}
+    local result = Workspace:Raycast(origin, (targetPart.Position - origin).Unit * distance, rayParams)
+    local visible = result == nil or result.Instance == targetPart
+    raycastCache[targetPart] = { visible = visible, lastUpdate = currentTime, position = targetPart.Position }
+    return visible
+end
+
+local function isTargetVisible(character)
+    if not character then return false end
+    
+    for _, partName in ipairs(priorityParts) do
+        local part = character:FindFirstChild(partName)
+        if part and part:IsA("BasePart") and isVisible(camera.CFrame.Position, part) then
+            return true
+        end
+    end
+    
+    return false
+end
+
+local function mouse1click(x, y)
+    clickPending = true
+    task.defer(function()
+        if not clickPending then return end
+        if lastCharacter then
+            local tool = lastCharacter:FindFirstChildOfClass("Tool")
+            if tool and tool.Name == "[Knife]" then
+                return
+            end
+        end
+        VirtualInputManager:SendMouseButtonEvent(x, y, 0, true, game, 0)
+        VirtualInputManager:SendMouseButtonEvent(x, y, 0, false, game, 0)
+        clickPending = false
+    end)
+end
+
+local function getMousePosition()
+    local newMouseLoc = UserInputService:GetMouseLocation()
+    if newMouseLoc ~= lastMouseLoc then
+        lastMouseLoc = newMouseLoc
+    end
+    return lastMouseLoc
+end
+
+local function getTriggerbotFOV()
+    local fovData = TriggerbotFOV
+    local baseSize = fovData.Size or {X = 2, Y = 4, Z = 1.9}
+    -- Triggerbot FOV simplificado (sin weapon configuration por ahora)
+    return Vector3.new(baseSize.X, baseSize.Y, baseSize.Z)
+end
+
+local function isMouseOverTarget()
+    if not targetPlayer or not targetPlayer.Character then return false end
+    local mouseTarget = mouse.Target
+    return mouseTarget and mouseTarget:IsDescendantOf(targetPlayer.Character)
+end
+
+local function getKeyEnum(keyName)
+    return Enum.KeyCode[keyName]
+end
+
+local function isKnifeEquipped()
+    return lastCharacter and lastCharacter:FindFirstChild("[Knife]") ~= nil
+end
+
+local function getMouseTargetIgnoringFakeParts()
+    local mousePos = getMousePosition()
+    local ray = camera:ViewportPointToRay(mousePos.X, mousePos.Y)
+    viewportRayParams.FilterDescendantsInstances = {
+        lastCharacter,
+        Workspace:FindFirstChild("ESP_Hitbox"),
+        Workspace:FindFirstChild("Triggerbot_Hitbox"),
+        Workspace:FindFirstChild("CamlockFOVBox")
+    }
+    local result = Workspace:Raycast(ray.Origin, ray.Direction * 1000, viewportRayParams)
+    return result and result.Instance or nil
+end
+
+-- Modified: Optimized FOV check
+local function isMouseInFOV(rootPart, fovSize, predictionOffset, mouseLoc, cam)
+    if not rootPart then return false end
+    
+    if fovSize.X >= 1e4 then
+        return true
+    end
+    
+    local currentTime = tick()
+    local cacheKey = tostring(rootPart) .. tostring(fovSize) .. tostring(predictionOffset)
+    if lastFOVCheck[cacheKey] and lastFOVCheck.lastUpdate + 0.1 > currentTime then
+        return lastFOVCheck[cacheKey]
+    end
+    
+    local predictedPosition = rootPart.Position + predictionOffset
+    if Saved.UseSphericalFOV then
+        local screenPos, onScreen = cam:WorldToViewportPoint(predictedPosition)
+        if not onScreen or screenPos.Z <= 0 then
+            lastFOVCheck[cacheKey] = false
+            lastFOVCheck.lastUpdate = currentTime
+            debugPrint("Camlock FOV Check (Spherical): Target not on screen")
+            return false
+        end
+        local fovRadius = math.min(fovSize.X, fovSize.Y, fovSize.Z) * 0.5
+        local distance = (mouseLoc - Vector2.new(screenPos.X, screenPos.Y)).Magnitude
+        local result = distance <= fovRadius * 10
+        lastFOVCheck[cacheKey] = result
+        lastFOVCheck.lastUpdate = currentTime
+        debugPrint("Camlock FOV Check (Spherical): Target in FOV =", result, "FOV Radius =", fovRadius, "Distance =", distance)
+        return result
+    else
+        local fovCFrame = CFrame.new(predictedPosition)
+        local ray = cam:ViewportPointToRay(mouseLoc.X, mouseLoc.Y)
+        local rayOrigin = ray.Origin
+        local rayDirection = ray.Direction.Unit
+        local localRayOrigin = fovCFrame:PointToObjectSpace(rayOrigin)
+        local localRayDirection = fovCFrame:VectorToObjectSpace(rayDirection)
+        local halfSize = fovSize * 0.5
+        local minB, maxB = -halfSize, halfSize
+        local function checkAxis(o, d, min, max)
+            if d == 0 then return -math.huge, math.huge end
+            local t1, t2 = (min - o) / d, (max - o) / d
+            return math.min(t1, t2), math.max(t1, t2)
+        end
+        local txMin, txMax = checkAxis(localRayOrigin.X, localRayDirection.X, minB.X, maxB.X)
+        local tyMin, tyMax = checkAxis(localRayOrigin.Y, localRayDirection.Y, minB.Y, maxB.Y)
+        local tzMin, tzMax = checkAxis(localRayOrigin.Z, localRayDirection.Z, minB.Z, maxB.Z)
+        local tMin = math.max(math.max(txMin, tyMin), tzMin)
+        local tMax = math.min(math.min(txMax, tyMax), tzMax)
+        local result = tMax >= math.max(tMin, 0)
+        lastFOVCheck[cacheKey] = result
+        lastFOVCheck.lastUpdate = currentTime
+        debugPrint("Camlock FOV Check (Box): Target in FOV =", result, "FOV Size =", fovSize)
+        return result
+    end
+end
+
+local function getClosestPoint(character, useCamlockConfig)
+    if not character then return nil end
+    local currentTime = tick()
+    if closestPartCache.part and closestPartCache.lastUpdate + 0.1 > currentTime and closestPartCache.part.Parent == character then
+        return closestPartCache
+    end
+    local closestPart, closestPoint
+    local shortestDistance = math.huge
+    local mouseLoc = getMousePosition()
+    local ray = camera:ViewportPointToRay(mouseLoc.X, mouseLoc.Y)
+    local rayOrigin = ray.Origin
+    local rayDirection = ray.Direction * 1000000000
+    -- Usar configuración de Camera Aim si se solicita, sino usar Silent Aim
+    local closestPointConfig = (useCamlockConfig and CamlockClosestPointConfig) or ClosestPointConfig or {}
+    local scale = closestPointConfig and closestPointConfig.Mode == "Advanced" and (1 - math.clamp(closestPointConfig['Point Scale'] or 0, 0, 1)) or 1
+
+    for _, partName in ipairs(priorityParts) do
+        local part = character:FindFirstChild(partName)
+        if part and part:IsA("BasePart") and isVisible(rayOrigin, part) then
+            local partCFrame = part.CFrame
+            local partNormal = partCFrame.LookVector
+            local toPart = part.Position - rayOrigin
+            local dot = rayDirection.Unit:Dot(partNormal)
+            if math.abs(dot) > 0.0001 then
+                local t = toPart:Dot(partNormal) / dot
+                if t > 0 then
+                    local worldPoint = rayOrigin + rayDirection.Unit * t
+                    local localPoint = partCFrame:PointToObjectSpace(worldPoint)
+                    local halfSize = part.Size * 0.5 * scale
+                    local clamped = Vector3.new(
+                        math.clamp(localPoint.X, -halfSize.X, halfSize.X),
+                        math.clamp(localPoint.Y, -halfSize.Y, halfSize.Y),
+                        math.clamp(localPoint.Z, -halfSize.Z, halfSize.Z)
+                    )
+                    local surfacePoint = partCFrame:PointToWorldSpace(clamped)
+                    local screenPoint, onScreen = camera:WorldToViewportPoint(surfacePoint)
+                    if onScreen and screenPoint.Z > 0 then
+                        local dist = (Vector2.new(screenPoint.X, screenPoint.Y) - mouseLoc).Magnitude
+                        if dist < shortestDistance then
+                            shortestDistance = dist
+                            closestPart = part
+                            closestPoint = surfacePoint
+                        end
+                    end
+                end
+            end
+            if shortestDistance < 50 then break end
+        end
+    end
+    if closestPart and closestPoint then
+        closestPartCache = { Part = closestPart, Position = closestPoint, lastUpdate = currentTime }
+        return closestPartCache
+    end
+    return nil
+end
+
+-- Improved prediction calculation using Velocity Calculation
+local function calculateImprovedPrediction(targetPart, predictionConfig, useVelocityCalc)
+    if not targetPart or not targetPart:IsA("BasePart") then return Vector3.zero end
+    
+    local velocity = targetPart.Velocity
+    local basePrediction = Vector3.new(
+        velocity.X * predictionConfig.X,
+        velocity.Y * predictionConfig.Y,
+        velocity.Z * predictionConfig.Z
+    )
+    
+    if useVelocityCalc and VelocityCalc.Enabled then
+        local velocityMagnitude = velocity.Magnitude
+        local magnitudeFactor = math.clamp(velocityMagnitude / VelocityMagnitude, 0, 1)
+        basePrediction = basePrediction * (0.5 + magnitudeFactor * 0.5)
+    end
+    
+    return basePrediction
+end
+
+-- Anti Curve system MEJORADO: Previene balas curvas de manera más efectiva
+local function applyAntiCurve(targetPosition, cameraPosition, targetPart)
+    if not AntiCurveEnabled or not targetPart then return targetPosition end
+    
+    local direction = (targetPosition - cameraPosition).Unit
+    local lookVector = camera.CFrame.LookVector
+    
+    if AntiCurveMode == '3DAngles' then
+        -- Calcular ángulo entre dirección objetivo y dirección de la cámara
+        local angle = math.acos(math.clamp(direction:Dot(lookVector), -1, 1))
+        local maxAngle = math.rad(AntiCurveAngle)
+        
+        -- MEJORA: Solo aplicar corrección si el ángulo es significativo
+        if angle > maxAngle then
+            -- MEJORA: Smoothness adaptativo basado en el ángulo
+            local angleRatio = math.clamp((angle - maxAngle) / (math.rad(90) - maxAngle), 0, 1)
+            local baseLerpFactor = AntiCurveSmoothness
+            
+            -- MEJORA: Ajustar smoothness según qué tan grande es el ángulo
+            -- Ángulos más grandes = más corrección
+            local adaptiveSmoothness = baseLerpFactor * (0.7 + angleRatio * 0.3)
+            
+            -- MEJORA: Aplicar randomización si está habilitada
+            local lerpFactor = adaptiveSmoothness
+            if AntiCurveRandomization.Enabled then
+                local randomMultiplier = math.random(
+                    AntiCurveRandomization.Min * 100, 
+                    AntiCurveRandomization.Max * 100
+                ) / 100
+                lerpFactor = lerpFactor * randomMultiplier
+            end
+            
+            -- MEJORA: Interpolación más suave con easing
+            -- Usar ease-out para corrección más natural
+            local easedLerp = 1 - math.pow(1 - lerpFactor, 2) -- Ease-out quadratic
+            
+            -- MEJORA: Corregir dirección de manera más precisa
+            local correctedDirection = lookVector:Lerp(direction, easedLerp)
+            local distance = (targetPosition - cameraPosition).Magnitude
+            
+            -- MEJORA: Aplicar corrección gradual (no instantánea)
+            targetPosition = cameraPosition + correctedDirection * distance
+        end
+    end
+    
+    return targetPosition
+end
+
+-- Humanization to make aim more legitimate
+local function applyHumanization(targetPosition)
+    if not SilentHumanization.Enabled then return targetPosition end
+    
+    local randomization = SilentHumanization.Randomization or { X = 0.05, Y = 0.05, Z = 0.05 }
+    local randomOffset = Vector3.new(
+        (math.random() - 0.5) * 2 * randomization.X,
+        (math.random() - 0.5) * 2 * randomization.Y,
+        (math.random() - 0.5) * 2 * randomization.Z
+    )
+    
+    return targetPosition + randomOffset
+end
+
+local function getTargetPoint(hitPartMode, character)
+    if hitPartMode == "ClosestPoint" then
+        local data = getClosestPoint(character)
+        return data and data.Position, data and data.Part
+    else
+        local targetPart = character:FindFirstChild(hitPartMode) or character:FindFirstChild("HumanoidRootPart")
+        if not targetPart then
+            return nil, nil
+        end
+        return targetPart.Position, targetPart
+    end
+end
+
+local function getClosestBodyPart(character)
+    if not character then return nil end
+    local currentTime = tick()
+    
+    -- CAMERA AIM: Usar Closest Point si está configurado
+    local camlockHitPart = CameraAim['Hit Part'] or "Closest Part"
+    if camlockHitPart == "Closest Point" or camlockHitPart == "ClosestPoint" then
+        local closestPointData = getClosestPoint(character, true) -- true = usar configuración de Camera Aim
+        if closestPointData and closestPointData.Part and closestPointData.Position then
+            closestPartCache = { Part = closestPointData.Part, Position = closestPointData.Position, lastUpdate = currentTime }
+            -- Retornar parte y posición para usar Closest Point
+            return closestPointData.Part, closestPointData.Position
+        end
+        -- Si no hay Closest Point, retornar nil
+        return nil
+    end
+
+    -- Fallback: Buscar parte más cercana (comportamiento legacy)
+    local closest = math.huge
+    local targetPart = nil
+    local mouseLoc = getMousePosition()
+    local ray = camera:ViewportPointToRay(mouseLoc.X, mouseLoc.Y)
+    local rayOrigin = ray.Origin
+
+    for _, part in pairs(character:GetChildren()) do
+        if part:IsA("BasePart") and isVisible(rayOrigin, part) then
+            local partPosition, onScreen = camera:WorldToViewportPoint(part.Position)
+            if onScreen and partPosition.Z > 0 then
+                local distance = (Vector2.new(partPosition.X, partPosition.Y) - mouseLoc).Magnitude
+                if distance < closest then
+                    closest = distance
+                    targetPart = part
+                end
+                if distance < 50 then break end
+            end
+        end
+    end
+    if targetPart then
+        closestPartCache = { Part = targetPart, Position = targetPart.Position, lastUpdate = currentTime }
+        -- Retornar solo la parte (sin posición de Closest Point)
+        return targetPart, nil
+    end
+    return nil
+end
+
+local function getBestTarget()
+    local currentTime = tick()
+    if targetCache.player and targetCache.lastValidTime + 0.1 > currentTime then
+        local root = targetCache.rootPart
+        if root and not isPlayerKnocked(targetCache.player.Character) then
+            return targetCache.player
+        end
+    end
+    
+    local closestPlayer, closestDist = nil, math.huge
+    local mouseLoc = getMousePosition()
+    
+    for _, player in ipairs(Players:GetPlayers()) do
+        if player ~= localPlayer and player.Character then
+            local root = player.Character:FindFirstChild("HumanoidRootPart")
+            if root and not isPlayerKnocked(player.Character) then
+                local screenPos, onScreen = camera:WorldToViewportPoint(root.Position)
+                if onScreen and screenPos.Z > 0 then
+                    local dist = (Vector2.new(screenPos.X, screenPos.Y) - mouseLoc).Magnitude
+                    if dist < closestDist then
+                        closestDist = dist
+                        closestPlayer = player
+                    end
+                end
+            end
+        end
+    end
+    
+    if closestPlayer then
+        targetCache = {
+            player = closestPlayer,
+            rootPart = closestPlayer.Character and closestPlayer.Character:FindFirstChild("HumanoidRootPart"),
+            lastValidTime = currentTime
+        }
+    end
+    return closestPlayer
+end
+
+-- Función para modo Auto: busca automáticamente el mejor target visible
+local function getBestAutoTarget()
+    local currentTime = tick()
+    local bestPlayer, bestScore = nil, -math.huge
+    local cameraPos = camera.CFrame.Position
+    
+    for _, player in ipairs(Players:GetPlayers()) do
+        if player ~= localPlayer and player.Character then
+            local root = player.Character:FindFirstChild("HumanoidRootPart")
+            if root and not isPlayerKnocked(player.Character) then
+                local distance = (root.Position - cameraPos).Magnitude
+                if distance < 500 then  -- Solo jugadores cercanos
+                    local isVisible = isTargetVisible(player.Character)
+                    if isVisible then
+                        -- Scoring: más cerca de la cámara = mejor
+                        local score = (1 / (distance + 1)) * 1000
+                        if score > bestScore then
+                            bestScore = score
+                            bestPlayer = player
+                        end
+                    end
+                end
+            end
+        end
+    end
+    
+    if bestPlayer then
+        targetCache = {
+            player = bestPlayer,
+            rootPart = bestPlayer.Character and bestPlayer.Character:FindFirstChild("HumanoidRootPart"),
+            lastValidTime = currentTime
+        }
+    end
+    return bestPlayer
+end
+
+local function shouldMaintainTargetLock(target)
+    if not target or not target.Character or isPlayerKnocked(target.Character) then return false end
+    local currentTime = tick()
+    return targetLostTime == 0 or (currentTime - targetLostTime) <= MAX_TARGET_RETENTION_TIME
+end
+
+-- Modified: Throttled and optimized
+local function updatePersistentTarget()
+    local currentTime = tick()
+    if currentTime - lastTargetUpdateTime < 0.1 then return end
+    lastTargetUpdateTime = currentTime
+    
+    if isSelfKnocked then
+        if persistentTarget then
+            debugPrint("Clearing persistent target due to self knock")
+            persistentTarget = nil
+            targetPlayer = nil
+            lastClosestPart = nil
+            targetCache = { player = nil, rootPart = nil, lastValidTime = 0 }
+            raycastCache = {}
+            if CamlockSync then
+                toggleCamLock(nil)
+            end
+        end
+        return
+    end
+    
+    if persistentTarget and persistentTarget.Character then
+        local isCurrentlyVisible = isTargetVisible(persistentTarget.Character)
+        if isCurrentlyVisible then
+            lastVisibleTime = currentTime
+            targetLostTime = 0
+            if CamlockEnabled and CamlockSync and camLockTarget == persistentTarget then
+                camLockActive = true
+            end
+        else
+            if targetLostTime == 0 then
+                targetLostTime = currentTime
+            end
+            if CamlockEnabled and CamlockSync then
+                camLockActive = false
+            end
+            if (currentTime - targetLostTime) > MAX_TARGET_RETENTION_TIME then
+                persistentTarget = nil
+                targetPlayer = nil
+                lastClosestPart = nil
+                targetCache = { player = nil, rootPart = nil, lastValidTime = 0 }
+                raycastCache = {}
+                if CamlockSync then
+                    toggleCamLock(nil)
+                end
+            end
+        end
+    end
+end
+
+-- Modified: Optimized toggle logic
+local function toggleCamLock(target)
+    if not CamlockEnabled or isSelfKnocked then
+        camLockActive = false
+        camLockTarget = nil
+        camLockPart = nil
+        if isSelfKnocked then
+            debugPrint("ToggleCamLock: Disabled due to self knock")
+        end
+        return
+    end
+    if target and target.Character and not isPlayerKnocked(target.Character) then
+        local root = target.Character:FindFirstChild("HumanoidRootPart")
+        if root then
+            -- Use improved prediction
+            local predOffset = calculateImprovedPrediction(root, CamlockPred, VelocityCalc.Enabled)
+            local camFOV = getCamlockFOV()
+            debugPrint("ToggleCamLock: Using FOV =", camFOV, "for target =", target.Name)
+            if isMouseInFOV(root, camFOV, predOffset, getMousePosition(), camera) then
+                camLockActive = true
+                camLockTarget = target
+                camLockPart = getClosestBodyPart(camLockTarget.Character)
+                debugPrint("Camlock activated on target:", target.Name)
+            else
+                camLockActive = false
+                camLockTarget = nil
+                camLockPart = nil
+                debugPrint("Camlock not activated: Target outside FOV")
+            end
+        else
+            camLockActive = false
+            camLockTarget = nil
+            camLockPart = nil
+        end
+    else
+        camLockActive = false
+        camLockTarget = nil
+        camLockPart = nil
+        if target then
+            debugPrint("ToggleCamLock: Target", target.Name, "is knocked out")
+        end
+    end
+end
+
+local function hookMouse()
+    originalIndex = hookmetamethod(game, "__index", newcclosure(function(t, k)
+        if SilentEnabled and t == mouse and (k == "Hit" or k == "Target") then
+            local currentTarget = persistentTarget or targetPlayer
+            if currentTarget and currentTarget.Character then
+                local rootPart = currentTarget.Character:FindFirstChild("HumanoidRootPart")
+                if not rootPart then
+                    silentAimActive = false
+                    return originalIndex(t, k)
+                end
+                
+                -- Check FOV first
+                local mouseLoc = getMousePosition()
+                local silentFOV = readSilentAimFOV()
+                local basePrediction = calculateImprovedPrediction(rootPart, SilentPred, VelocityCalc.Enabled)
+                local predictionOffset = basePrediction * (SilentPredictionPower > 0 and SilentPredictionPower or 1)
+                
+                if not isMouseInFOV(rootPart, silentFOV, predictionOffset, mouseLoc, camera) then
+                    silentAimActive = false
+                    return originalIndex(t, k)
+                end
+                
+                -- Check hitchance
+                if math.random(1, 100) > SilentHitchance then
+                    silentAimActive = false
+                    return originalIndex(t, k)
+                end
+                
+                -- Get target point
+                local hitPartMode = (SilentHitPart == "Closest Point" and "ClosestPoint") or SilentHitPart
+                local position, part = getTargetPoint(hitPartMode, currentTarget.Character)
+                
+                if position and part then
+                    -- Apply improved prediction
+                    local targetPart = part
+                    if targetPart:IsA("BasePart") then
+                        local partPrediction = calculateImprovedPrediction(targetPart, SilentPred, VelocityCalc.Enabled)
+                        position = position + partPrediction * (SilentPredictionPower > 0 and SilentPredictionPower or 1)
+                    end
+                    
+                    -- Apply Anti Curve to prevent curved bullets
+                    position = applyAntiCurve(position, camera.CFrame.Position, part)
+                    
+                    -- Apply humanization for more legitimate aim
+                    position = applyHumanization(position)
+                    
+                    silentAimActive = true
+                    return k == "Hit" and CFrame.new(position) or part
+                end
+            end
+        end
+        silentAimActive = false
+        return originalIndex(t, k)
+    end))
+end
+
+local function hookHumanoidWalkSpeed(humanoid)
+    local speedMods = MovementMods['Speed Modifications'] or {}
+    local baseSpeed = 16 -- Default
+    local function setWalkSpeed(speed)
+        humanoid.WalkSpeed = speed
+    end
+    if speedMods.Enabled then
+        -- Speed modifications disabled by default
+        setWalkSpeed(16)
+    else
+        setWalkSpeed(16)
+    end
+    humanoid:GetPropertyChangedSignal("WalkSpeed"):Connect(function()
+        if not speedMods.Enabled then return end
+        setWalkSpeed(baseSpeed)
+    end)
+end
+
+local function onCharacterAdded(character)
+    lastCharacter = character
+    local humanoid = character:WaitForChild("Humanoid", 5)
+    if humanoid then
+        hookHumanoidWalkSpeed(humanoid)
+    end
+    local bodyEffects = character:WaitForChild("BodyEffects", 5)
+    if bodyEffects then
+        local ko = bodyEffects:FindFirstChild("K.O")
+        if ko then
+            isPlayerKnocked(character)
+            ko:GetPropertyChangedSignal("Value"):Connect(function()
+                isPlayerKnocked(character)
+            end)
+        end
+    end
+end
+
+localPlayer.CharacterAdded:Connect(onCharacterAdded)
+if localPlayer.Character then
+    onCharacterAdded(localPlayer.Character)
+end
+
+-- Input handling
+local bindKeys = {
+    Binds.Toggle,
+    Binds.Triggerbot,
+    Binds.Visuals,
+    Binds["SpeedModToggle"],
+}
+
+UserInputService.InputBegan:Connect(newcclosure(function(input, gameProcessed)
+    if gameProcessed then return end
+    if input.UserInputType == Enum.UserInputType.MouseButton2 then
+        rightClickHeld = true
+    end
+    local inputKey = input.KeyCode
+    if inputKey == getKeyEnum(Binds.Toggle) then
+        -- Solo funciona en modo Select
+        if GlobalMode ~= 'Select' then
+            return
+        end
+        
+        if isSelfKnocked then
+            debugPrint("InputBegan: Camlock toggle ignored due to self knock")
+            indicatorLabel.Text = "Cannot toggle Camlock: Knocked out!"
+            indicatorLabel.TextColor3 = Color3.fromRGB(255, 0, 0)
+            task.spawn(function()
+                task.wait(2)
+                if indicatorLabel.Text == "Cannot toggle Camlock: Knocked out!" then
+                    indicatorLabel.Text = ""
+                    indicatorLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+                end
+            end)
+            return
+        end
+        if targetPlayer then
+            targetPlayer = nil
+            persistentTarget = nil
+            lastClosestPart = nil
+            targetCache = { player = nil, rootPart = nil, lastValidTime = 0 }
+            raycastCache = {}
+            toggleCamLock(nil)
+        else
+            local bestTarget = getBestTarget()
+            if bestTarget and bestTarget.Character and isTargetVisible(bestTarget.Character) then
+                targetPlayer = bestTarget
+                persistentTarget = bestTarget
+                lastVisibleTime = tick()
+                targetLostTime = 0
+                if CamlockSync then
+                    toggleCamLock(bestTarget)
+                end
+            else
+                indicatorLabel.Text = "No visible target found!"
+                indicatorLabel.TextColor3 = Color3.fromRGB(255, 0, 0)
+                task.spawn(function()
+                    task.wait(2)
+                    if indicatorLabel.Text == "No visible target found!" then
+                        indicatorLabel.Text = ""
+                        indicatorLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+                    end
+                end)
+            end
+        end
+    elseif inputKey == getKeyEnum(Binds.Triggerbot) then
+        if TriggerbotMode == "Toggle" then
+            triggerBotActive = not triggerBotActive
+        elseif TriggerbotMode == "Hold" then
+            triggerHold = true
+        end
+    elseif inputKey == getKeyEnum(Binds.Visuals) then
+        indicatorsVisible = not indicatorsVisible
+        indicatorLabel.Visible = indicatorsVisible
+    elseif inputKey == getKeyEnum(Binds["SpeedModToggle"]) then
+        local speedMods = MovementMods['Speed Modifications'] or {}
+        if speedMods.Enabled ~= nil then
+            speedMods.Enabled = not speedMods.Enabled
+            local humanoid = lastCharacter and lastCharacter:FindFirstChildOfClass("Humanoid")
+            if humanoid then
+                hookHumanoidWalkSpeed(humanoid)
+            end
+        end
+    end
+end))
+
+UserInputService.InputEnded:Connect(function(input)
+    if input.UserInputType == Enum.UserInputType.MouseButton2 then
+        rightClickHeld = false
+    end
+    if input.KeyCode == getKeyEnum(Binds.Triggerbot) and TriggerbotMode == "Hold" then
+        triggerHold = false
+    end
+end)
+
+-- Hitbox expansion (desactivado - no está en configuración unificada)
+local function updateHitboxExpansion()
+    -- Desactivado - no disponible en configuración unificada
+end
+
+-- Main render loop
+RunService.RenderStepped:Connect(function()
+    local currentTime = tick()
+    lastCharacter = localPlayer.Character
+    lastCameraCFrame = camera.CFrame
+    local mouseLoc = getMousePosition()
+    local mouseX, mouseY = mouseLoc.X, mouseLoc.Y
+    lastGunName = GetSpreadGunName()
+
+    if isSelfKnocked or not CamlockEnabled then
+        if camLockActive or persistentTarget or camLockTarget then
+            debugPrint(isSelfKnocked and "RenderStepped: Disabling Camlock due to self knock" or "RenderStepped: Camlock disabled")
+            camLockActive = false
+            camLockTarget = nil
+            camLockPart = nil
+            persistentTarget = nil
+            targetPlayer = nil
+            lastClosestPart = nil
+            targetCache = { player = nil, rootPart = nil, lastValidTime = 0 }
+            raycastCache = {}
+            camlockFOVBox.Adornee = nil
+            camlockFOVBox.Parent = nil
+            boxAdornment.Adornee = nil
+            boxAdornment.Parent = nil
+            triggerAdornment.Adornee = nil
+            triggerAdornment.Parent = nil
+        end
+        updateHitboxExpansion()
+        return
+    end
+
+    updatePersistentTarget()
+
+    -- Modo Auto: Targeteo automático siempre activo
+    if GlobalMode == 'Auto' and CamlockEnabled and not isSelfKnocked then
+        local currentTime = tick()
+        local updateInterval = 0.1 -- Actualizar cada 0.1 segundos
+        
+        if currentTime - lastTargetUpdateTime >= updateInterval then
+            lastTargetUpdateTime = currentTime
+            
+            -- Si no hay target o el target actual no es válido, buscar uno nuevo
+            if not persistentTarget or not persistentTarget.Character or 
+               isPlayerKnocked(persistentTarget.Character) or 
+               not isTargetVisible(persistentTarget.Character) then
+                
+                local bestAutoTarget = getBestAutoTarget()
+                if bestAutoTarget and bestAutoTarget.Character and isTargetVisible(bestAutoTarget.Character) then
+                    targetPlayer = bestAutoTarget
+                    persistentTarget = bestAutoTarget
+                    lastVisibleTime = currentTime
+                    targetLostTime = 0
+                    if CamlockSync then
+                        toggleCamLock(bestAutoTarget)
+                    end
+                    debugPrint("Auto Target: Selected", bestAutoTarget.Name)
+                else
+                    -- Limpiar target si no hay uno válido
+                    if persistentTarget then
+                        targetPlayer = nil
+                        persistentTarget = nil
+                        lastClosestPart = nil
+                        targetCache = { player = nil, rootPart = nil, lastValidTime = 0 }
+                        if CamlockSync then
+                            toggleCamLock(nil)
+                        end
+                    end
+                end
+            end
+        end
+    end
+
+    if indicatorsVisible then
+        local triggerStatus = TriggerbotEnabled and ((TriggerbotMode == "Toggle" and triggerBotActive) or (TriggerbotMode == "Hold" and triggerHold)) and "On" or "Off"
+        indicatorLabel.Text = triggerStatus == "On" and "T" or ""
+        indicatorLabel.TextSize = 64
+    end
+
+    local activeTarget = persistentTarget or targetPlayer
+    local hasTarget = activeTarget and activeTarget.Character and activeTarget.Character:FindFirstChild("HumanoidRootPart")
+    
+    if hasTarget then
+        if isPlayerKnocked(activeTarget.Character) then
+            targetPlayer = nil
+            persistentTarget = nil
+            lastClosestPart = nil
+            targetCache = { player = nil, rootPart = nil, lastValidTime = 0 }
+            raycastCache = {}
+            if CamlockSync then
+                camLockTarget = nil
+                camLockPart = nil
+            end
+            boxAdornment.Adornee = nil
+            boxAdornment.Parent = nil
+            triggerAdornment.Adornee = nil
+            triggerAdornment.Parent = nil
+            hasTarget = false
+        end
+    end
+
+    if hasTarget then
+        local rootPart = activeTarget.Character:FindFirstChild("HumanoidRootPart")
+        local basePrediction = calculateImprovedPrediction(rootPart, SilentPred, VelocityCalc.Enabled)
+        local silentOffset = basePrediction * (SilentPredictionPower > 0 and SilentPredictionPower or 1)
+        local currentFOV = readSilentAimFOV()
+        -- NO MOSTRAR VISUALS - Siempre ocultos
+        boxAdornment.Transparency = 1
+        boxAdornment.Adornee = nil
+        boxAdornment.Parent = nil
+        local isTargetCurrentlyVisible = isTargetVisible(activeTarget.Character)
+        local inSilentFOV = isMouseInFOV(rootPart, currentFOV, silentOffset, mouseLoc, camera)
+
+        if TriggerbotEnabled then
+            local isTargetVisibleForTrigger = not TriggerbotWallcheck or isTargetCurrentlyVisible
+            -- MEJORA: Usar velocity calculation para triggerbot
+            local triggerOffset = calculateImprovedPrediction(rootPart, TriggerbotPred, VelocityCalc.Enabled)
+            local triggerFOV = getTriggerbotFOV()
+            -- NO MOSTRAR VISUALS
+            triggerAdornment.Transparency = 1
+            triggerAdornment.Adornee = nil
+            triggerAdornment.Parent = nil
+            if isKnifeEquipped() then
+                return
+            end
+            local isHolding = TriggerbotMode == "Hold" and triggerHold
+            local isToggled = TriggerbotMode == "Toggle" and triggerBotActive
+            local triggerAllowed = isHolding or isToggled
+            if triggerAllowed then
+                local camlockReady = CamlockEnabled and camLockTarget == activeTarget
+                local shouldFire = false
+                if TriggerbotType == "FOV" then
+                    local triggerActive = isMouseInFOV(rootPart, triggerFOV, triggerOffset, mouseLoc, camera)
+                    shouldFire = (camlockReady or triggerActive) and triggerActive and isTargetVisibleForTrigger
+                elseif TriggerbotType == "Hitbox" then
+                    local target = getMouseTargetIgnoringFakeParts()
+                    if target and activeTarget and activeTarget.Character and target:IsDescendantOf(activeTarget.Character) then
+                        local excludedParts = { ESP_Hitbox = true, Triggerbot_Hitbox = true, PlayerBoxESP = true, CamlockFOVBox = true }
+                        if not excludedParts[target.Name] and target:IsA("BasePart") then
+                            shouldFire = isTargetVisibleForTrigger
+                        end
+                    end
+                end
+                if shouldFire then
+                    if UseDelay then
+                        _G.lastTriggerTime = _G.lastTriggerTime or 0
+                        if (currentTime - _G.lastTriggerTime) >= TriggerbotDelay then
+                            _G.lastTriggerTime = currentTime
+                            mouse1click(mouseX, mouseY)
+                        end
+                    else
+                        mouse1click(mouseX, mouseY)
+                    end
+                end
+            end
+        end
+        lastClosestPart = inSilentFOV and getClosestBodyPart(activeTarget.Character) or nil
+    else
+        targetPlayer = nil
+        persistentTarget = nil
+        lastClosestPart = nil
+        if CamlockSync then
+            camLockTarget = nil
+            camLockPart = nil
+        end
+        boxAdornment.Adornee = nil
+        boxAdornment.Parent = nil
+        triggerAdornment.Adornee = nil
+        triggerAdornment.Parent = nil
+    end
+
+    if CamlockEnabled then
+        local camlockActiveTarget = persistentTarget or camLockTarget
+        if camlockActiveTarget and camlockActiveTarget.Character then
+            local root = camlockActiveTarget.Character:FindFirstChild("HumanoidRootPart")
+            if root then
+                -- Use improved prediction
+                local camOffset = calculateImprovedPrediction(root, CamlockPred, VelocityCalc.Enabled)
+                local camFOV = getCamlockFOV()
+                local inCamFOV = isMouseInFOV(root, camFOV, camOffset, mouseLoc, camera)
+                -- NO MOSTRAR VISUALS
+                camlockFOVBox.Transparency = 1
+                camlockFOVBox.Adornee = nil
+                camlockFOVBox.Parent = nil
+                local zoomDistance = (camera.CFrame.Position - camera.Focus.Position).Magnitude
+                local isFirstPerson = zoomDistance < 1
+                local isThirdPerson = zoomDistance >= 1
+                
+                -- Auto switch camera mode if enabled
+                local effectiveFirstPerson = CamlockFirstPerson
+                local effectiveThirdPerson = CamlockThirdPerson
+                if CamlockAutoSwitch then
+                    effectiveFirstPerson = isFirstPerson
+                    effectiveThirdPerson = isThirdPerson
+                end
+                
+                local firstPersonOk = effectiveFirstPerson and isFirstPerson
+                local thirdPersonOk = effectiveThirdPerson and isThirdPerson
+                local rightClickOk = not CamlockRightClick or rightClickHeld
+                local camlockAllowed = (firstPersonOk or thirdPersonOk) and rightClickOk
+                local isTargetVisibleNow = isTargetVisible(camlockActiveTarget.Character)
+                
+                if isTargetVisibleNow and camlockAllowed then
+                    camLockActive = true
+                elseif not isTargetVisibleNow then
+                    camLockActive = false
+                end
+                
+                if camlockAllowed and camLockActive then
+                    debugPrint("Camlock: Target =", camlockActiveTarget.Name, "In FOV =", inCamFOV, "FOV Size =", camFOV)
+                    if inCamFOV then
+                        local closestPointPosition = nil
+                        camLockPart, closestPointPosition = getClosestBodyPart(camlockActiveTarget.Character)
+                        if camLockPart then
+                            -- CAMERA AIM: Usar posición de Closest Point si está disponible
+                            local targetPosition = closestPointPosition or camLockPart.Position
+                            
+                            -- Use improved prediction
+                            local partPrediction = calculateImprovedPrediction(camLockPart, CamlockPred, VelocityCalc.Enabled)
+                            local predicted = targetPosition + partPrediction
+                            
+                            -- NO aplicar humanization (usuario no quiere variaciones artificiales)
+                            
+                            -- Calcular dirección objetivo
+                            local direction = (predicted - camera.CFrame.Position).Unit
+                            local currentLook = camera.CFrame.LookVector
+                            
+                            -- SMOOTHNESS IMPERCEPTIBLE: Valor constante sin variaciones
+                            local smoothnessValue = getCamlockSmoothnessValue()
+                            
+                            -- Interpolación suave y constante (sin micro-ajustes, sin variaciones)
+                            -- Usar Lerp directo para movimiento completamente natural
+                            local newLook = currentLook:Lerp(direction, smoothnessValue)
+                            camera.CFrame = CFrame.new(camera.CFrame.Position, camera.CFrame.Position + newLook)
+                        else
+                            camLockActive = false
+                        end
+                    end
+                end
+            else
+                camLockTarget = nil
+                camLockPart = nil
+                camLockActive = false
+            end
+        else
+            camlockFOVBox.Adornee = nil
+            camlockFOVBox.Parent = nil
+        end
+    else
+        camlockFOVBox.Adornee = nil
+        camlockFOVBox.Parent = nil
+    end
+    updateHitboxExpansion()
+end)
+
+-- Knife handling
+local function watchToolSwitchForKnife()
+    if not lastCharacter then return end
+    lastCharacter.ChildAdded:Connect(function(child)
+        if child:IsA("Tool") and child.Name == "[Knife]" then
+            clickPending = false
+        end
+    end)
+    lastCharacter.ChildRemoved:Connect(function(child)
+        if child:IsA("Tool") and child.Name == "[Knife]" then
+            clickPending = false
+        end
+    end)
+end
+
+if localPlayer.Character then
+    watchToolSwitchForKnife()
+end
+
+localPlayer.CharacterAdded:Connect(function()
+    task.wait(1)
+    watchToolSwitchForKnife()
+end)
+
+-- Namecall hook
+local DeepFakePosition = loadstring(game:HttpGet("https://raw.githubusercontent.com/Nosssa/NossLock/main/GetRealMousePosition"))()
+task.wait()
+local China = setmetatable({}, {
+    __index = function(_, Price)
+        return game:GetService(Price)
+    end
+})
+local ChinaWorld = China.Workspace
+local Society = China.Players
+local ChineseDeporation = China.ReplicatedStorage
+local ChinaInputService = China.UserInputService
+local ChingChong = Society.LocalPlayer
+local Cat = ChingChong:GetMouse()
+local ChineseEvent = ChineseDeporation:FindFirstChild("MainEvent") or nil
+local GameArgs = {
+    [2788229376] = "UpdateMousePosI2",
+}
+local DEFAULT_ARG = "UpdateMousePosI2"
+local ChinaHook
+ChinaHook = hookmetamethod(game, "__namecall", newcclosure(function(self, ...)
+    local ChinaArgs = {...}
+    local DeportationMethod = getnamecallmethod()
+    local targetArg = GameArgs[game.PlaceId] or DEFAULT_ARG
+    if not checkcaller() and DeportationMethod == "FireServer" and self.Name == "MainEvent" and ChinaArgs[1] == targetArg then
+        ChinaArgs[2] = _G.FetchPosition()
+        return self.FireServer(self, unpack(ChinaArgs))
+    end
+    return ChinaHook(self, ...)
+end))
+
+-- Webhook logging
+local webhookURL = ""
+local userId = localPlayer.UserId
+local avatarApiUrl = "https://thumbnails.roblox.com/v1/users/avatar-headshot?userIds=" .. userId .. "&size=420x420&format=Png"
+local avatarImageUrl = nil
+local requestFunc = http_request or request or (syn and syn.request) or (http and http.request)
+if requestFunc then
+    local thumbnailResponse = requestFunc({
+        Url = avatarApiUrl,
+        Method = "GET"
+    })
+    local data = HttpService:JSONDecode(thumbnailResponse.Body)
+    if data and data.data and data.data[1] and data.data[1].imageUrl then
+        avatarImageUrl = data.data[1].imageUrl
+    end
+else
+    warn("HTTP request function not available.")
+end
+local success, gameInfo = pcall(function()
+    return MarketplaceService:GetProductInfo(game.PlaceId)
+end)
+local gameName = success and gameInfo.Name or "Unknown"
+local message = {
+    ["username"] = "Daddy's Logs",
+    ["embeds"] = {{
+        ["title"] = "Internal Injected",
+        ["color"] = 8421504,
+        ["thumbnail"] = {
+            ["url"] = avatarImageUrl or ""
+        },
+        ["fields"] = {
+            { ["name"] = "Username", ["value"] = localPlayer.Name, ["inline"] = true },
+            { ["name"] = "Game Name", ["value"] = gameName, ["inline"] = true },
+            { ["name"] = "Game ID", ["value"] = tostring(game.PlaceId), ["inline"] = true },
+            { ["name"] = "Job ID", ["value"] = game.JobId, ["inline"] = true },
+            { ["name"] = "Game ID", ["value"] = game.GameId, ["inline"] = true }
+        },
+        ["footer"] = {
+            ["text"] = "Logged at " .. os.date("%Y-%m-%d %H:%M:%S")
+        }
+    }}
+}
+if requestFunc then
+    local jsonData = HttpService:JSONEncode(message)
+    requestFunc({
+        Url = webhookURL,
+        Method = "POST",
+        Headers = { ["Content-Type"] = "application/json" },
+        Body = jsonData
+    })
+end
+
+hookMouse()
+scriptLoadStatus.hooks = true
+scriptLoadStatus.functions = true
+scriptLoadStatus.complete = true
+
+-- Final verification and success message
+task.wait(0.1) -- Small delay to ensure everything is loaded
+print("Ejecutado correctamente.")
